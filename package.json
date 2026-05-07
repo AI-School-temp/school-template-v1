@@ -1,0 +1,14 @@
+{
+  "name": "isc-school-template",
+  "version": "1.0.0",
+  "description": "ISC Eternity AI 校受講用テンプレート",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "APP_ENV=sandbox node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {}
+}

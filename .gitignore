@@ -1,0 +1,45 @@
+# 環境変数ファイル（.env.example は除く）
+.env
+.env.sandbox
+.env.dev
+.env.staging
+.env.prod
+.env.local
+.env.*.local
+
+# シークレット・証明書
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+secrets/
+
+# Claude Code ローカル設定
+.claude/settings.local.json
+.claude/agents/
+.claude/projects/
+
+# 依存関係
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ビルド成果物
+dist/
+build/
+.next/
+coverage/
+
+# エディタ
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# ログ・バックアップ
+*.log
+*.backup
+*.bak
